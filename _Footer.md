@@ -1,1 +1,1 @@
-Wish us luck! HAHAHA God Bless Us
+Face Mask Type Detection
