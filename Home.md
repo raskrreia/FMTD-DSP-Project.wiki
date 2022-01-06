@@ -3,6 +3,7 @@ Welcome to the FMTD-DSP-Project wiki!
 In this project we created a program that can detect these four classes:
 
 1. No Mask - A person not wearing mask.
+
 ![No Mask](https://64.media.tumblr.com/b188b7afe6d06efe7bb649de11dc490d/tumblr_pdzbqzsD0M1tt423fo5_500.png)
 
 2. Fabric/Cloth Mask - A mask made from fabric.
